@@ -29,6 +29,7 @@
             <th>端</th>
             <th>载荷</th>
             <th>态</th>
+            <th>半缓</th>
             <th>时间</th>
           </tr>
         </thead>
@@ -38,6 +39,10 @@
             <td>{{ r.device_name }}</td>
             <td>{{ r.payload }}</td>
             <td><span class="tag">{{ r.status }}</span></td>
+            <td class="mono">
+              <span v-if="r.half_id != null" class="tag">{{ r.half_id }}</span>
+              <span v-else class="muted">—</span>
+            </td>
             <td class="mono">{{ r.at }}</td>
           </tr>
         </tbody>

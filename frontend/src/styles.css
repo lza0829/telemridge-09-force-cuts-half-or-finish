@@ -236,6 +236,22 @@ th {
   color: var(--danger);
 }
 
+.msg.hint {
+  line-height: 1.5;
+  font-size: 0.82rem;
+}
+
+.muted {
+  color: #97a5a0;
+}
+
+.preview {
+  border-top: 1px dashed var(--line);
+  margin-top: 0.7rem;
+  padding-top: 0.6rem;
+  font-size: 0.86rem;
+}
+
 .hero-strip {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
